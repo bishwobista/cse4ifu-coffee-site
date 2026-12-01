@@ -1,0 +1,223 @@
+:root {
+  --ink: /* TODO: choose text colour */;
+  --paper: /* TODO: choose background colour */;
+  --accent: /* TODO: choose accent colour */;
+  --max-width: 1120px;
+}
+
+* {
+  box-sizing: border-box;
+}
+html {
+	scroll-behavior: smooth;
+
+body {
+  margin: 0;
+  font-family: /* TODO: add a font stack */;
+  line-height: 1.6;
+  background-color:#faf7f2;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+ul, li{
+	list-style: none;
+}
+a{
+	text-decoration: none;
+		color: brown;
+
+}
+
+header{
+	display: flex;
+	align-items:center;
+	justify-content:space-between;
+	 padding-inline: 24px;
+}
+ul{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+li{
+	margin-right: 2rem;
+}
+
+.hero{
+	background-color: #f0d8b4;
+	display:flex;
+	align-items-center;
+	justify-content:center;
+}
+.hero img{
+	
+	height: 400px;
+	max-width: 60%;
+	object-fit: cover;
+}
+.hero div{
+	margin: 50px;
+}
+.hero div .eyebrow{
+	margin: 0;
+	font-size: 12px;
+	font-size: 12px;
+	color: green;
+}
+.hero div h1{
+	font-size: 40px;
+	color: brown;
+	line-height: 40px;
+	margin-bottom: 0;
+}
+.hero div .text-small{
+	font-size: 10px;
+	color: gray;
+	margin-top: 0 !important;
+}
+.hero div .button {
+  font-size: 12px;
+  color: white;
+  background-color: black; 
+  padding: 10px 20px;      
+  border-radius: 20px;     
+  border: none;          
+  cursor: pointer; 
+}
+
+
+#menu {
+
+	margin: 20px 25px;
+}
+#menu .main-top{
+	display: flex;
+	align-items:center;
+	justify-content: space-between;
+}
+.menu-grid{
+	display:grid;
+	gap:20p;
+	grid-template-columns: repeat(4, 1fr);
+}
+article{
+	background-color: #ffffff; 
+  border: 1px solid #e0d8d0;
+  border-radius: 8px;
+  padding: 10px;
+  margin-right: 15px; 
+}
+
+
+#visit{
+		background-color: #f0d8b4;
+
+	padding: 20px 150px 20px 25px;
+	display:flex;
+	align-items:center;
+	justify-content: space-between;
+}
+
+.contact {
+		background-color: #f0d8b4;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 40px 24px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.contact button {
+  align-self: flex-start;
+  padding: 10px 20px;
+  background-color: #2b2118;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+
+footer{
+	background: black;
+		display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+footer p{
+	color:white;
+	font-size: 12px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+  Suggested selectors are provided so you can build the page without copying
+  the full reference implementation.
+
+  .site-header   brand and navigation
+  .hero          headline, introduction and hero image
+  .section       consistent page spacing
+  .menu-grid     coffee cards using Grid
+  .split         location and opening-hours columns
+  .contact       contact details and form
+  .site-footer   footer styling
+*/
+
+/* TODO: Add base typography and link styles. */
+
+/* TODO: Style the header and navigation. Use Flexbox. */
+
+/* TODO: Build the two-column hero. Add a single-column mobile layout. */
+
+/* TODO: Style the menu cards with Grid. */
+
+/* TODO: Style the visit and contact sections. */
+
+/* TODO: Style form labels, inputs, focus states and the submit button. */
+
+/* TODO: Add a mobile-first or max-width media query for narrow screens. */

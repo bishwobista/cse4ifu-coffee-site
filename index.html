@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fern & Bean</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <a href="#">Fern & Bean</a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">BENDIGO · OPEN DAILY</p>
+        <h1>Good coffee, a quiet table, a warm welcome.</h1>
+        <p class="text-small">Small-batch coffee and fresh pastries in the heart of Bendigo.</p>
+        <a class="button" href="#menu">View the menu</a>
+      </div>
+      <img src="../assets/coffee-hero.jpg" alt="Warmly lit cafe interior with baristas preparing coffee at the counter">
+    </section>
+
+    <section id="menu" class="section">
+	<div class="main-top">
+      <p class="eyebrow" style="font-size: 10px; margin-bottom: 0;">MADE TO ORDER</p>
+      <h2 style="font-size: 40px; margin-bottom: 0;">Coffee menu</h2>
+	  </div>
+	  <hr/>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <h3>Espresso</h3>
+          <p>Double shot, chocolate and citrus notes.</p>
+          <strong>$4.00</strong>
+        </article>
+        <article class="menu-item">
+          <h3>Flat white</h3>
+          <p>Espresso with silky steamed milk.</p>
+          <strong>$4.80</strong>
+        </article>
+        <article class="menu-item">
+          <h3>Filter coffee</h3>
+          <p>Rotating single origin batch brew.</p>
+          <strong>$5.00</strong>
+        </article>
+        <article class="menu-item">
+          <h3>Mocha</h3>
+          <p>Espresso, dark chocolate and steamed milk.</p>
+          <strong>$5.40</strong>
+        </article>
+      </div>
+    </section>
+
+    <section id="visit" class="section split">
+      <div>
+        <p class="eyebrow">FIND US</p>
+        <h2>Visit Fern & Bean</h2>
+        <p>14 Market Street<br>Bendigo VIC 3550</p>
+        <p><a href="https://google.com">Open in Maps</a></p>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <dl>
+          <dt>Monday–Friday</dt>
+          <dd>7:00 am–4:00 pm</dd>
+          <dt>Saturday</dt>
+          <dd>8:00 am–3:00 pm</dd>
+          <dt>Sunday</dt>
+          <dd>Closed</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <p class="eyebrow">SAY HELLO</p>
+        <h2>Contact</h2>
+        <p>Questions about group bookings or dietary needs? Send us a message.</p>
+        <p>
+          <a>hello@fernandbean.example</a><br>
+          <a href="tel:+61354440100">(03) 5444 0100</a>
+        </p>
+      </div>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send message</button>
+        <p class="text-small">This teaching form does not send data.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Fern & Bean. Teaching example for CSE4IFU.</p>
+  </footer>
+</body>
+</html>
